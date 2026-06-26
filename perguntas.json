@@ -1,0 +1,122 @@
+[
+  {
+    "pergunta": 1,
+    "textos": [
+      "1. O que mais te atrai em projetos de dados?",
+      "",
+      "1. Construir pipelines e integrar sistemas de dados.",
+      "2. Criar relatorios e dashboards para tomada de decisao.",
+      "3. Descobrir padroes e gerar previsoes a partir dos dados.",
+      "4. Definir a estrutura e a estrategia de armazenamento dos dados.",
+      "5. Desenvolver sistemas inteligentes baseados em IA."
+    ]
+  },
+  {
+    "pergunta": 2,
+    "textos": [
+      "2. Qual atividade voce considera mais interessante?",
+      "",
+      "1. Automatizar fluxos de processamento de dados.",
+      "2. Analisar indicadores de desempenho do negocio.",
+      "3. Aplicar estatistica para resolver problemas complexos.",
+      "4. Projetar ambientes escalaveis de dados para toda a empresa.",
+      "5. Treinar e implantar modelos de Machine Learning."
+    ]
+  },
+  {
+    "pergunta": 3,
+    "textos": [
+      "3. Qual ferramenta voce teria mais interesse em aprender?",
+      "",
+      "1. Apache Spark.",
+      "2. Power BI.",
+      "3. Python para analise estatistica.",
+      "4. Ferramentas de modelagem e arquitetura de dados.",
+      "5. TensorFlow ou PyTorch."
+    ]
+  },
+  {
+    "pergunta": 4,
+    "textos": [
+      "4. Em uma empresa, voce gostaria de ser responsavel por:",
+      "",
+      "1. Garantir que os dados cheguem corretamente aos sistemas analiticos.",
+      "2. Produzir insights para apoiar decisoes estrategicas.",
+      "3. Construir modelos preditivos e algoritmos.",
+      "4. Definir padroes e governanca dos dados.",
+      "5. Colocar modelos de IA em producao."
+    ]
+  },
+  {
+    "pergunta": 5,
+    "textos": [
+      "5. Qual destas tarefas parece mais divertida?",
+      "",
+      "1. Otimizar consultas e pipelines de dados.",
+      "2. Criar visualizacoes para apresentar resultados.",
+      "3. Investigar correlacoes e tendencias ocultas.",
+      "4. Desenhar a arquitetura de um Data Lake.",
+      "5. Melhorar a performance de modelos de IA."
+    ]
+  },
+  {
+    "pergunta": 6,
+    "textos": [
+      "6. O que voce prefere fazer quando recebe um problema?",
+      "",
+      "1. Organizar e estruturar os dados necessarios.",
+      "2. Examinar os dados e identificar oportunidades.",
+      "3. Formular hipoteses e testa-las cientificamente.",
+      "4. Planejar a solucao de dados de longo prazo.",
+      "5. Desenvolver modelos capazes de aprender automaticamente."
+    ]
+  },
+  {
+    "pergunta": 7,
+    "textos": [
+      "7. Qual habilidade voce considera mais importante?",
+      "",
+      "1. Engenharia e integracao de sistemas.",
+      "2. Comunicacao de resultados.",
+      "3. Estatistica e matematica.",
+      "4. Visao estrategica e arquitetura tecnologica.",
+      "5. Inteligencia Artificial e Machine Learning."
+    ]
+  },
+  {
+    "pergunta": 8,
+    "textos": [
+      "8. Em qual resultado voce sentiria mais orgulho?",
+      "",
+      "1. Um pipeline processando bilhoes de registros diariamente.",
+      "2. Um dashboard que ajudou a empresa a aumentar vendas.",
+      "3. Um modelo que preve eventos com alta precisao.",
+      "4. Uma arquitetura escalavel utilizada por toda a organizacao.",
+      "5. Um sistema de IA funcionando em producao para milhares de usuarios."
+    ]
+  },
+  {
+    "pergunta": 9,
+    "textos": [
+      "9. O que mais desperta sua curiosidade?",
+      "",
+      "1. Como os dados sao coletados e transportados.",
+      "2. Como transformar dados em informacoes uteis.",
+      "3. Como criar previsoes e descobertas cientificas.",
+      "4. Como conectar diferentes plataformas de dados.",
+      "5. Como ensinar maquinas a tomar decisoes."
+    ]
+  },
+  {
+    "pergunta": 10,
+    "textos": [
+      "10. Qual frase mais combina com voce?",
+      "",
+      "1. Quero construir a infraestrutura que movimenta os dados.",
+      "2. Quero transformar dados em decisoes.",
+      "3. Quero usar dados para prever o futuro.",
+      "4. Quero desenhar o ecossistema de dados da empresa.",
+      "5. Quero criar solucoes inteligentes com IA."
+    ]
+  }
+]
